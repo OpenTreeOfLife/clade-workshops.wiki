@@ -39,6 +39,7 @@
 
 ## Organizers / Project people
 * Mark Westneat, FuturePhy
+* David Maddison, FuturePhy
 * Karen Cranston, Open Tree of Life, [github](https://github.com/kcranston), [twitter](https://twitter.com/kcranstn)
 * Luke Harmon, Arbor
 * Mark Holder, Open Tree of Life, [github](https://github.com/mtholder)
