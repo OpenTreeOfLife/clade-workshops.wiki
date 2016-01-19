@@ -9,7 +9,7 @@
 * Kyle Luckenbill, Acad Nat Sci, Phila
 * Laura Jackson, Univ South Dakota
 * Kole Kubicek, Texas A & M Univ
-* Ricardo Betancur, University of Puerto Rico - Río Piedras
+* Tiago Carvalho, Acad Nat Sci, Phila 
 
 ## Beetles
 * Duane McKenna, Unicv Memphis
@@ -41,5 +41,5 @@
 * Mark Westneat, FuturePhy
 * Karen Cranston, Open Tree of Life, [github](https://github.com/kcranston), [twitter](https://twitter.com/kcranstn)
 * Luke Harmon, Arbor
-* Mark Holder, Open Tree of Life
+* Mark Holder, Open Tree of Life, [github](https://github.com/mtholder)
 * Emily-Jane McTavish, Open Tree of Life
