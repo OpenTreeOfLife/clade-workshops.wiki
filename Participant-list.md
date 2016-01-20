@@ -9,7 +9,7 @@
 * Kyle Luckenbill, Acad Nat Sci, Phila
 * Laura Jackson, Univ South Dakota
 * Kole Kubicek, Texas A & M Univ
-* Ricardo Betancur, Univ Puert Rico 
+* Ricardo Betancur, Univ Puerto Rico 
 
 ## Beetles
 * Duane McKenna, Unicv Memphis
