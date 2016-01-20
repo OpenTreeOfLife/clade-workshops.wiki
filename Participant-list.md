@@ -16,8 +16,8 @@
 * Dave Clarke (McKenna Lab, U. Memphis)
 * Julie Allen (U. Illinois)
 * Daisie Huang (U. British Columbia)
-* Caroline Chaboo (U. Kansas), cschaboo@ku.edu
-* Steve Davis (AMNH), sdavis@amnh.org
+* Caroline Chaboo (U. Kansas)
+* Steve Davis (AMNH)
 * Gaurav Vaidya (U. Colorado)
 * Guanyang Zhang (ASU)
 * Nico Franz (ASU)
