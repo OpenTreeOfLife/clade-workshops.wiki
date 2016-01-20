@@ -9,7 +9,7 @@
 * Kyle Luckenbill, Acad Nat Sci, Phila
 * Laura Jackson, Univ South Dakota
 * Kole Kubicek, Texas A & M Univ
-* Tiago Carvalho, Acad Nat Sci, Phila 
+* Ricardo Betancur, Univ Puert Rico 
 
 ## Beetles
 * Duane McKenna, Unicv Memphis
@@ -38,7 +38,7 @@
 * Dasha Leary, Naval Research Lab
 
 ## Organizers / Project people
-* Mark Westneat, FuturePhy
+* Mark Westneat, FuturePhy [github](https://github.com/mwestneat), [twitter](https://twitter.com/mwestneat)
 * David Maddison, FuturePhy
 * Karen Cranston, Open Tree of Life, [github](https://github.com/kcranston), [twitter](https://twitter.com/kcranstn)
 * Luke Harmon, Arbor
