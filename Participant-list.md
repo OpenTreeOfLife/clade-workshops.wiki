@@ -1,6 +1,6 @@
 ## Catfishes
 
-* Wasila Dahdul, Univ South Dakota
+* Wasila Dahdul, Univ South Dakota, [github](https://github.com/wdahdul)
 * John Lundberg, Acad Nat Sci, Phila
 * Mariangeles Arce, Acad Nat Sci, Phila
 * John Sullivan, Cornell Univ
