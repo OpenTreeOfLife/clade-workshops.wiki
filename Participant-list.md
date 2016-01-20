@@ -5,7 +5,7 @@
 * Mariangeles Arce, Acad Nat Sci, Phila
 * John Sullivan, Cornell Univ
 * Mark Sabaj-Perez, Acad Nat Sci, Phila
-* James Balhoff, RTI International Research
+* Jim Balhoff, RTI International, North Carolina, [github](https://github.com/balhoff), [twitter](https://twitter.com/balhoff)
 * Kyle Luckenbill, Acad Nat Sci, Phila
 * Laura Jackson, Univ South Dakota
 * Kole Kubicek, Texas A & M Univ
