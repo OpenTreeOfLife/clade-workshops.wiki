@@ -45,3 +45,4 @@
 * Joe Miller, NSF
 * Mark Holder, Open Tree of Life, [github](https://github.com/mtholder)
 * Emily Jane McTavish, Open Tree of Life, [github](https://github.com/snacktavish) [twitter](https://twitter.com/snacktavish)
+* Jonathan Rees, Open Tree of Life, [github](https://github.com/jar398) [twitter](https://twitter.com/jar346)
