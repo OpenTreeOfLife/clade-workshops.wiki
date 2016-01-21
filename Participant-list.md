@@ -18,7 +18,7 @@
 * Daisie Huang (U. British Columbia)
 * Caroline Chaboo (U. Kansas)
 * Steve Davis (AMNH)
-* Gaurav Vaidya (U. Colorado)
+* Gaurav Vaidya (U. Colorado) [github](https://github.com/gaurav), [twitter](https://twitter.com/mrvaidya)
 * Guanyang Zhang (ASU)
 * Nico Franz (ASU)
 * Stephany Haddad (McKenna Lab, U. Memphis)
