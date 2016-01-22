@@ -28,7 +28,7 @@
 ## Barnacles
 * Diana Jones, Western Australian Museum
 * Jens Høeg, University of Copenhagen
-* Christine Ewers-Saucedo, University of California - Davis  
+* Christine Ewers-Saucedo, University of California - Davis [github](https://github.com/ewersSaucedo), [twitter](https://twitter.com/ewers_saucedo), [website](https://about.me/ewers_saucedo)
 * Henrik Glenner, University of Bergen
 * Marcos Pérez-Losada, George Washington University
 * Daniel Campo , University of Southern California
