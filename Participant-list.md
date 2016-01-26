@@ -15,7 +15,7 @@
 * Duane McKenna, Unicv Memphis
 * Dave Clarke (McKenna Lab, U. Memphis)
 * Julie Allen (U. Illinois)
-* Daisie Huang (U. British Columbia)
+* Daisie Huang (U. British Columbia) [github](https://github.com/daisieclickie), [twitter](https://twitter.com/daisieh)
 * Caroline Chaboo (U. Kansas)
 * Steve Davis (AMNH)
 * Gaurav Vaidya (U. Colorado) [github](https://github.com/gaurav), [twitter](https://twitter.com/mrvaidya)
