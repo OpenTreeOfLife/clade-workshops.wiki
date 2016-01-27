@@ -41,7 +41,7 @@
 * Mark Westneat, FuturePhy [github](https://github.com/mwestneat), [twitter](https://twitter.com/mwestneat)
 * David Maddison, FuturePhy
 * Karen Cranston, Open Tree of Life, [github](https://github.com/kcranston), [twitter](https://twitter.com/kcranstn)
-* Luke Harmon, Arbor
+* Luke Harmon, Arbor [github](https://github.com/lukejharmon), [twitter](https://twitter.com/lukejharmon)
 * Joe Miller, NSF
 * Mark Holder, Open Tree of Life, [github](https://github.com/mtholder)
 * Emily Jane McTavish, Open Tree of Life, [github](https://github.com/snacktavish) [twitter](https://twitter.com/snacktavish)
