@@ -3,8 +3,7 @@
 * Wasila Dahdul, Univ South Dakota, [github](https://github.com/wdahdul)
 * John Lundberg, Acad Nat Sci, Phila
 * Mariangeles Arce, Acad Nat Sci, Phila
-* John Sullivan, Cornell Univ
-* Mark Sabaj-Perez, Acad Nat Sci, Phila
+* Brian Sidlauskas, University of Oregon
 * Jim Balhoff, RTI International, North Carolina, [github](https://github.com/balhoff), [twitter](https://twitter.com/balhoff)
 * Kyle Luckenbill, Acad Nat Sci, Phila
 * Laura Jackson, Univ South Dakota
