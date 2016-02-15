@@ -11,18 +11,17 @@
 * Ricardo Betancur, Univ Puerto Rico 
 
 ## Beetles
-* Duane McKenna, Unicv Memphis
-* Dave Clarke (McKenna Lab, U. Memphis)
 * Julie Allen (U. Illinois)
-* Daisie Huang (U. British Columbia) [github](https://github.com/daisieh), [twitter](https://twitter.com/daisieclickie)
 * Caroline Chaboo (U. Kansas)
-* Steve Davis (AMNH)
-* Gaurav Vaidya (U. Colorado) [github](https://github.com/gaurav), [twitter](https://twitter.com/mrvaidya)
-* Guanyang Zhang (ASU)
-* Nico Franz (ASU), [github](https://github.com/nfranz), [twitter](https://twitter.com/taxonbytes)
-* Stephany Haddad (McKenna Lab, U. Memphis)
 * Lourdes Chamorro (USDA-SEL; NMNH)
- 
+* Dave Clarke (McKenna Lab, U. Memphis)
+* Steve Davis (AMNH)
+* Nico Franz (ASU) [github](https://github.com/nfranz), [twitter](https://twitter.com/taxonbytes)
+* Stephany Haddad (McKenna Lab, U. Memphis)
+* Daisie Huang (U. British Columbia) [github](https://github.com/daisieh), [twitter](https://twitter.com/daisieclickie)
+* Duane McKenna, Univ. Memphis
+* Gaurav Vaidya (U. Colorado) [github](https://github.com/gaurav), [twitter](https://twitter.com/mrvaidya)
+* Guanyang Zhang (ASU) 
 
 ## Barnacles
 * Diana Jones, Western Australian Museum
