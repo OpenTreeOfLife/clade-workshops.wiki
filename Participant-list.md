@@ -19,7 +19,7 @@
 * Steve Davis (AMNH)
 * Gaurav Vaidya (U. Colorado) [github](https://github.com/gaurav), [twitter](https://twitter.com/mrvaidya)
 * Guanyang Zhang (ASU)
-* Nico Franz (ASU), [twitter](https://twitter.com/taxonbytes)
+* Nico Franz (ASU), [github](https://github.com/nfranz), [twitter](https://twitter.com/taxonbytes)
 * Stephany Haddad (McKenna Lab, U. Memphis)
 * Lourdes Chamorro (USDA-SEL; NMNH)
  
