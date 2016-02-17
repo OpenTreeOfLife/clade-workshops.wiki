@@ -18,8 +18,8 @@
 * Steve Davis, AMNH [twitter] (https://twitter.com/WeevilSteve)
 * Nico Franz, ASU, [github](https://github.com/nfranz), [twitter](https://twitter.com/taxonbytes)
 * Stephany Haddad, McKenna Lab, U. Memphis
-* Daisie Huang, U. British Columbia, [github](https://github.com/daisieh), [twitter](https://twitter.com/daisieclickie)
-* Duane McKenna, Univ. Memphis
+* Daisie Huang, U. British Columbia, [github] (https://github.com/daisieh), [twitter](https://twitter.com/daisieclickie)
+* Duane McKenna, Univ. Memphis [website] (https://umdrive.memphis.edu/dmckenna/public/index.html)
 * Gaurav Vaidya, U. Colorado, [github](https://github.com/gaurav), [twitter](https://twitter.com/mrvaidya)
 * Guanyang Zhang, ASU, [website] (http://www.somanyinsects.org/), [github] (https://github.com/GZhang2), [twitter] (https://twitter.com/GYZhang2)
 
