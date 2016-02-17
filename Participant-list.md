@@ -21,7 +21,7 @@
 * Daisie Huang, U. British Columbia, [github](https://github.com/daisieh), [twitter](https://twitter.com/daisieclickie)
 * Duane McKenna, Univ. Memphis
 * Gaurav Vaidya, U. Colorado, [github](https://github.com/gaurav), [twitter](https://twitter.com/mrvaidya)
-* Guanyang Zhang, ASU 
+* Guanyang Zhang, ASU, [website] (http://www.somanyinsects.org/), [github] (https://github.com/GZhang2), [twitter] (https://twitter.com/GYZhang2)
 
 ## Barnacles
 * Diana Jones, Western Australian Museum
