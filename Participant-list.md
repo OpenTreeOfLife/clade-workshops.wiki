@@ -11,11 +11,11 @@
 * Ricardo Betancur, Univ Puerto Rico 
 
 ## Beetles
-* Julie Allen, U. Illinois
-* Caroline Chaboo, U. Kansas
-* Lourdes Chamorro, USDA-SEL, NMNH
+* Julie Allen, U. Illinois [website] (http://wwx.inhs.illinois.edu/directory/show/juliema), [twitter] (https://twitter.com/juliamallen)
+* Caroline Chaboo, U. Kansas [website] (http://biodiversity.ku.edu/entomology/people/caroline-chaboo), [twitter] (https://twitter.com/CarolineSChaboo)
+* Lourdes Chamorro, USDA-SEL, NMNH [website] (http://www.ars.usda.gov/pandp/people/people.htm?personid=45986), [twitter] (https://twitter.com/LourdesChamorro)
 * Dave Clarke, McKenna Lab, U. Memphis,
-* Steve Davis, AMNH
+* Steve Davis, AMNH [twitter] (https://twitter.com/WeevilSteve)
 * Nico Franz, ASU, [github](https://github.com/nfranz), [twitter](https://twitter.com/taxonbytes)
 * Stephany Haddad, McKenna Lab, U. Memphis
 * Daisie Huang, U. British Columbia, [github](https://github.com/daisieh), [twitter](https://twitter.com/daisieclickie)
